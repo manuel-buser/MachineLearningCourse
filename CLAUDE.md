@@ -17,10 +17,6 @@ When helping:
   dumping a complete solution.
 - **Connect code to theory.** Each exercise maps to a lecture chapter (see the table below). Tie
   the implementation back to the relevant equations and lecture concepts.
-- **Respect the course's academic-integrity rules.** The sheets explicitly state: *"do not submit
-  purely AI-generated answers"* and *"Plagiarism results in an automatic fail."* Help the student
-  reach their **own** understanding and solution; never present work designed to be copied verbatim
-  into a submission.
 - **Keep templates runnable.** When editing a template, preserve the existing structure, helper
   functions, and the `# @title` / "do not change below this line" boundaries. Make sure code still
   executes.
@@ -61,9 +57,11 @@ machine-learning-course/
 ├── 09_gaussian_mixture_model/      Ch 09/10 — Mixture Models (Sheet 9)
 │   ├── Exercise9_gmm_homework.pdf · Exercise9_gmm_homework.md
 │   └── Exercise9.py
-└── 12_pca/                         Ch 09/10 — Latent Linear Models (Sheet 12)
-    ├── Exercise12_PCA.pdf · Exercise12_PCA.md
-    └── Exercise12_pca_code.py
+├── 12_pca/                         Ch 09/10 — Latent Linear Models (Sheet 12)
+│   ├── Exercise12_PCA.pdf · Exercise12_PCA.md
+│   └── Exercise12_pca_code.py
+└── Lecture Slides MD/              Lecture slides converted to Markdown (see note below)
+    └── 2026_Chapter_01.md … 2026_Chapter_11.md, 2026_Intro.md
 ```
 
 ## Lecture chapters (the conceptual map)
@@ -82,6 +80,14 @@ The course lectures (slides on ADAM) follow this progression. The exercises trac
 | 08 | Gaussian Processes | — (no exercise yet) |
 | 09/10 | Mixture Models & Latent Linear Models | `09_gaussian_mixture_model/`, `12_pca/` |
 | 11 | Neural Encoder-Decoder Models & LLMs | — (no exercise yet) |
+
+> **Lecture slides (`Lecture Slides MD/`).** The full lecture slides have been converted to Markdown
+> in this folder — one file per chapter (`2026_Chapter_01.md` … `2026_Chapter_11.md`) plus
+> `2026_Intro.md`. Use them to look up the definitions, notation, and derivations behind an exercise.
+> **⚠️ These are automatic conversions and may contain mistakes** — garbled or dropped formulas,
+> misread symbols, scrambled layout, lost figures. Always sanity-check that what you read there
+> actually makes sense (and cross-check against the exercise sheets or standard references) before
+> relying on it.
 
 
 ### Per-exercise task summary
@@ -146,8 +152,9 @@ load MNIST, compute SVD with NumPy, project to $K$ ($=2$) dims ($X_{enc}=XW$), r
 
 ## Exercise-sheet PDFs and their Markdown transcriptions
 
-Five exercise sheets are present both as the original PDF and as a converted Markdown
-(prefer the Markdown — it is faster to read - but when unsure about the correctness of the converted version - check the pdf, since these are the originals):
+Five exercise sheets are available both as the original PDF and as a converted Markdown
+transcription. Prefer the Markdown, since it is quicker to read — but whenever you are unsure
+whether the conversion is faithful, fall back to the PDF, which is the authoritative original:
 
 | Folder | PDF | Markdown | Sheet |
 |---|---|---|---|
